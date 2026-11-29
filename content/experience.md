@@ -19,12 +19,15 @@ sections:
       
       # Education or Experience section first?
       is_education_first: true
-  - block: resume-skills
+  - block: markdown
     content:
-      title: Skills & Hobbies
-      username: admin
-    design:
-      show_skill_percentage: false
+      title: Skills
+      text: |
+        **Programming & Development:** C++, Python, C#, R, MATLAB, Unity, XR development (Meta Quest / HoloLens)
+
+        **Research & Data Analysis:** User study design, statistical and mixed-effects modeling, biomechanical/sEMG signal processing, motion capture
+
+        **Tools & Hardware:** PyTorch / deep learning pipelines, LaTeX, ROS2, STM32, Arduino, PCB design
   - block: resume-languages
     content:
       title: Languages

@@ -34,22 +34,22 @@ sections:
     content:
       title: My Story 📕
       text: |
-          I am an undergraduate researcher in human-computer interaction (HCI) and extended reality (XR), currently pursuing a BEng in Mechatronics and Robotic Systems at Xi’an Jiaotong-Liverpool University, with expected graduation in July 2026.
+          I am a BEng graduate in Mechatronics and Robotic Systems from Xi’an Jiaotong-Liverpool University, where I graduated with Upper Second Class Honours in July 2026. My research interests include human-computer interaction (HCI), virtual and augmented reality (VR/AR), gaze interaction, 3D user interfaces, and text entry systems.
           
             
-          My research lies at the intersection of HCI, XR, and 3D user interfaces, with a particular focus on text entry, computational approaches, and multimodal interaction techniques for spatial computing. I am especially interested in designing robust and expressive interaction methods for immersive environments under real-world constraints.
+          My research explores how people interact with immersive environments, combining interaction technique design, prototype development, empirical studies, and computational modeling.
           
             
-          Currently, I am a <strong>Visiting Researcher</strong> at the ICD Lab, Tohoku University, leading a project on gaze-assisted text entry in VR. In parallel, I work as a <strong>Research Assistant</strong> with the FIT-AWE Lab at HKUST (Guangzhou), and as a <strong>Research Scientist Intern</strong> at the Institute of Software, Chinese Academy of Sciences.
+          I am a <strong>Visiting Researcher</strong> with the [Interactive Content Design Lab](https://www.icd.riec.tohoku.ac.jp/en/) at Tohoku University, where I lead a collaboration on gaze-assisted text entry in VR. I am also a <strong>Research Assistant</strong> with the [FIT-AWE Lab](https://fitawe.github.io/) at the Hong Kong University of Science and Technology (Guangzhou), under the mentorship of [Hai-Ning Liang](https://cma.hkust-gz.edu.cn/faculty-regular/hai-ning-liang/), and a <strong>Research Intern</strong> with the HCI-Tech Lab at the Institute of Software, Chinese Academy of Sciences, under the mentorship of [Jin Huang](http://jin-huang.net/).
           
             
-          I have co-authored research published in top-tier venues including <strong>CHI, IEEE TVCG, ISMAR, SUI, and PACM CGIT</strong>.
+          My published work spans gaze interaction, 3D selection, pointing models, virtual-environment navigation, AR text entry, and VR tutorial design, with papers at <strong>ACM TOG, CHI, IEEE TVCG, ISMAR, SUI, and PACM CGIT</strong>.
           
             
-          Before focusing on HCI, I developed a strong foundation in robotics and embedded systems through RoboMaster and ROS2-based multi-robot development. This engineering background continues to shape my research perspective, bridging the gap between hardware sensing, computational modeling, and human-centered design.
+          My earlier work in robotics and embedded systems includes developing a ROS2-based control framework for multi-robot coordination. This engineering background continues to inform my approach to human-centered interaction research.
           
             
-          I am actively seeking future Ph.D. and research opportunities in HCI, XR, and interactive computing. Please feel free to reach out via email at contact#xinan-yan.com (replace '#' with '@').
+          I hold an IELTS overall score of 7.0. I am actively seeking Ph.D. and research opportunities in HCI, XR, and interactive computing. For inquiries or potential opportunities, please contact me at [contact@xinan-yan.com](mailto:contact@xinan-yan.com).
           
 
   # - block: collection
